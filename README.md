@@ -59,7 +59,7 @@
 
 ### 5. 低配实例适配（本次改造重点）
 
-原始教学项目面向常规服务器，部署在 2 核 1.7 GB 的 ECS 上时暴露两个问题，均已解决：
+面向常规服务器，部署在 2 核 1.7 GB 的 ECS 上时暴露两个问题，均已解决：
 
 | 问题 | 处理 |
 |---|---|
@@ -165,16 +165,8 @@ docker compose --profile deploy exec app alembic upgrade head
 
 ---
 
-## 二次开发说明
-
-本项目**基于 [yuyuanweb/ai-picture-editor](https://github.com/yuyuanweb/ai-picture-editor) 二次开发**，原始项目来自编程导航（鱼皮）的付费教学课程，感谢原作者提供的完整全栈实现与教学资料。
-
-在原始项目基础上，本次改造完成了：产品场景从电商物料重构为小说配图；新增五类场景模板与领域化 Agent 提示词；针对 2 核 1.7 GB 低配实例做模型与超时适配；完成 HTTPS 生产部署与安全加固；修正不存在的模型 ID。详见上文「低配实例适配」与「技术决策」。
-
----
 
 ## 致谢
 
-- 原始教学项目：[yuyuanweb/ai-picture-editor](https://github.com/yuyuanweb/ai-picture-editor) 与编程导航（鱼皮）
 - 图像生成：阿里云百炼 qwen-image / qwen-plus
 - 抠图模型：rembg、ModelScope RMBG-2.0
